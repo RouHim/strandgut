@@ -1,3 +1,5 @@
+## [1.6.21](https://github.com/RouHim/strandgut/compare/v1.6.20...v1.6.21) (2026-12-21)
+
 ## [1.6.20](https://github.com/RouHim/strandgut/compare/v1.6.19...v1.6.20) (2026-12-21)
 
 ## [1.6.19](https://github.com/RouHim/strandgut/compare/v1.6.18...v1.6.19) (2026-11-28)
